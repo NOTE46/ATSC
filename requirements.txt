@@ -3,6 +3,6 @@ numpy==2.5.4
 opencv-python==4.13.0.92
 Pillow==13.0.0
 # Default PyPI wheel on Windows is CPU-only. For NVIDIA GPU (CUDA) acceleration (cu128, or cu126/cu130):
-# pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128 --force-reinstall --no-deps
-torch==2.11.0
+# pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cu128 --force-reinstall --no-deps
+torch==2.16.0
 ultralytics==8.4.33
